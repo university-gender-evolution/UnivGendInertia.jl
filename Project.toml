@@ -1,10 +1,11 @@
 name = "UnivGendInertia"
 uuid = "3f3a2004-2d20-4da0-aefb-41113c263bce"
-authors = ["Krishna Bhogaonker"]
 version = "1.0.0-DEV"
+authors = ["Krishna Bhogaonker"]
 
 [deps]
 CSV = "336ed68f-0bac-5ca0-87d4-7b16caf5d00b"
+CSVFiles = "5d742f6a-9f54-50ce-8119-2520741973ca"
 Clustering = "aaaa29a8-35af-508c-8bc3-b662a17a0fe5"
 Combinatorics = "861a8166-3701-5b0c-9a16-15d98fcdc6aa"
 ComponentArrays = "b0b7db55-cfe3-40fc-9ded-d10e2dbeff66"
@@ -35,6 +36,7 @@ Zygote = "e88e6eb3-aa80-5325-afca-941959d7151f"
 
 [compat]
 CSV = "0.10.15"
+CSVFiles = "1.0.2"
 Clustering = "0.15.8"
 Combinatorics = "1.0.3"
 ComponentArrays = "0.15.29"

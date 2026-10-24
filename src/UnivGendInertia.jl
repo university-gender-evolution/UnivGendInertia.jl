@@ -3,6 +3,7 @@ module UnivGendInertia
 # Write your package code here.
 using DataFrames
 using CSV
+using CSVFiles
 using FreqTables
 using Plots
 using StatFiles
@@ -21,7 +22,6 @@ using ComponentArrays
 using Combinatorics
 using Logging, LoggingExtras
 using Mustache
-
 
 include("Types.jl")
 include("API.jl")
